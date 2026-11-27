@@ -1,0 +1,18 @@
+{
+  "name": "exp-02-bored",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Bored v0.1：工具栏插件 + 手机挑战网页。无框架、无第三方运行时依赖、零远程请求。",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "build": "node scripts/build.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "package": "node scripts/package-extension.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "license": "UNLICENSED"
+}

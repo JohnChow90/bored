@@ -1,0 +1,397 @@
+{
+  "version": "3",
+  "cards": [
+    {
+      "id": "p001",
+      "no": 1,
+      "category": "工作与时间",
+      "question": "一周必须七天？谁拍的板？",
+      "options": [
+        {
+          "id": "A",
+          "text": "巴比伦人定的，罗马皇帝盖章"
+        },
+        {
+          "id": "B",
+          "text": "一年刚好除成 52 周"
+        },
+        {
+          "id": "C",
+          "text": "《圣经》创世七天的规矩"
+        }
+      ],
+      "answer": "A",
+      "explanation": "还真不是数学定的，是巴比伦人拍的板。月亮圆缺一轮29.5天，四段刚好各7天。他们又把肉眼能看见的七颗星，日月加金木水火土，一天配一颗。这套玩法传到罗马，公元321年君士坦丁定为官方制度，全世界的日历照这个节奏翻。365除不尽7，数学根本没说话的份。",
+      "takeaway": "一周七天，巴比伦人定的。",
+      "confidence": "multi_factor",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "Live Science: Origins of the days of the week",
+          "url": "https://www.livescience.com/45432-days-of-the-week.html"
+        },
+        {
+          "title": "Britannica: Week",
+          "url": "https://www.britannica.com/science/week"
+        }
+      ]
+    },
+    {
+      "id": "p002",
+      "no": 2,
+      "category": "工作与时间",
+      "question": "周一难受，真不是因为工作多？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是，周一的活最多"
+        },
+        {
+          "id": "B",
+          "text": "生物钟天生恨周一"
+        },
+        {
+          "id": "C",
+          "text": "周末睡得太爽，周一像倒时差"
+        }
+      ],
+      "answer": "C",
+      "explanation": "真不是活多，是身体在倒时差。周末晚睡晚起，生物钟往后推两三个小时；周一早上硬拉回7点起床，跟飞了三个时区一个感觉，研究者管这叫「社交时差」。再叠上周末自由、周一打卡的落差，情绪自然低。数据里周一确实最难熬，但差距没那么夸张，周中的压力一点不少。",
+      "takeaway": "周一难受，是时差不是命。",
+      "confidence": "multi_factor",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "Simply Psychology: Social Jet Lag and Mental Health",
+          "url": "https://www.simplypsychology.com/articles/social-jet-lag-mental-health"
+        }
+      ]
+    },
+    {
+      "id": "p003",
+      "no": 3,
+      "category": "工作与时间",
+      "question": "八小时工作制，是老板研究出来的吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "福特做实验发现八小时效率最高"
+        },
+        {
+          "id": "B",
+          "text": "工人运动上百年争取"
+        },
+        {
+          "id": "C",
+          "text": "国际组织测出的人体极限"
+        }
+      ],
+      "answer": "B",
+      "explanation": "不是老板发善心，是工人争来的。1817年欧文喊出「八小时劳动、八小时休闲、八小时休息」，各国工人接着罢了一百年。1914年福特把八小时配上5美元日薪，工人不跑了，同行才跟进。1938年美国立法管工时，两年后定成每周40小时。先有运动，后有法律，顺序别搞反。",
+      "takeaway": "八小时是争来的。",
+      "confidence": "multi_factor",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "History.com: The 5-Day Work Week — How We Got Here",
+          "url": "https://www.history.com/articles/five-day-work-week-labor-movement"
+        }
+      ]
+    },
+    {
+      "id": "p004",
+      "no": 4,
+      "category": "工作与时间",
+      "question": "打卡机最早不是抓迟到，是算工资的？",
+      "options": [
+        {
+          "id": "A",
+          "text": "对，先管出勤算工资"
+        },
+        {
+          "id": "B",
+          "text": "不对，就是抓迟到"
+        },
+        {
+          "id": "C",
+          "text": "不对，火车站拿它对时"
+        }
+      ],
+      "answer": "A",
+      "explanation": "对，先管工资，抓迟到是副业。1888年邦迪做了台机器：工人到场插卡，纸卡印下时间，月底照卡结账，工头没法瞎扣，老板抢着装。这门生意越做越大，公司后来并进了IBM的前身。到白领遍地、人事制度标准化，记录出勤才从车间搬进办公室，打卡熬成职场规矩。",
+      "takeaway": "打卡本来是算工资的。",
+      "confidence": "confirmed",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "99% Invisible: 100 Objects #15 — Bundy Clock",
+          "url": "https://99percentinvisible.org/episode/100-objects-015-bundy-clock/transcript"
+        }
+      ]
+    },
+    {
+      "id": "p005",
+      "no": 5,
+      "category": "物品与设计",
+      "question": "QWERTY 真的是故意让你打慢吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是，怕打太快卡壳"
+        },
+        {
+          "id": "B",
+          "text": "不全是，防卡壳改出来的，雷明顿卖火了"
+        },
+        {
+          "id": "C",
+          "text": "是把字母表打乱的密码"
+        }
+      ],
+      "answer": "B",
+      "explanation": "「故意减速」是传说，键盘史学家不认。当年肖尔斯的打字机连动杆爱卡，布局改了一版又一版，QWERTY 是其中一版；也有研究说是迁就电报员。真正定生死的是生意：1874年雷明顿量产，打字员学的就是它，后来的替代布局全没打赢。不是最快，是被锁死了。",
+      "takeaway": "QWERTY 靠锁死活下来，不靠快。",
+      "confidence": "multi_factor",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "HistoryFacts: Where Did the QWERTY Keyboard Layout Come From?",
+          "url": "https://historyfacts.com/science-industry/article/where-did-the-qwerty-keyboard-layout-come-from"
+        },
+        {
+          "title": "Smithsonian Magazine: The QWERTY Keyboard Will Never Die",
+          "url": "https://www.smithsonianmag.com/history/the-qwerty-keyboard-will-never-die-where-did-the-150-year-old-design-come-from-49863249"
+        }
+      ]
+    },
+    {
+      "id": "p006",
+      "no": 6,
+      "category": "物品与设计",
+      "question": "牛奶为什么住方盒子，可乐却住圆瓶子？",
+      "options": [
+        {
+          "id": "A",
+          "text": "材料商定的，省料"
+        },
+        {
+          "id": "B",
+          "text": "习惯，早餐配盒子"
+        },
+        {
+          "id": "C",
+          "text": "牛奶要冷藏，方盒省地方；可乐有气压，圆的扛得住"
+        }
+      ],
+      "answer": "C",
+      "explanation": "两本账：一本冷账，一本气账。牛奶全程冷链，冷柜寸土寸金，方盒码得最满，纸盒便宜、好堆、还防水好印字；可乐常温摆货架，但肚子里的碳酸压强不小，圆身受力最匀，怎么摇都不裂，塑料瓶易拉罐全是圆的。包装长什么样，是物流和物理定的，设计师只负责最后签个名。",
+      "takeaway": "方的省冷柜，圆的扛气压。",
+      "confidence": "multi_factor",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "Freakonomics: More From the \"Economic Naturalist\" Robert Frank",
+          "url": "https://freakonomics.com/2007/07/more-from-the-economic-naturalist-robert-frank"
+        }
+      ]
+    },
+    {
+      "id": "p007",
+      "no": 7,
+      "category": "物品与设计",
+      "question": "电梯镜子，真的是给你补妆的吗？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是，服务贴心"
+        },
+        {
+          "id": "B",
+          "text": "是让你解闷，等起来没那么烦"
+        },
+        {
+          "id": "C",
+          "text": "安保用，看背后"
+        }
+      ],
+      "answer": "B",
+      "explanation": "补妆是赠品，它治的是等得烦。小空间待着发慌，镜子让空间显大一倍；等电梯更无聊，盯楼层数字一分钟像十分钟，镜里有自己和同乘的人可看，注意力被占住就不抱怨了。写字楼的老故事：电梯没换、速度没提，装几面镜子，投诉就没了。人一忙，时间就快，这规律在哪都好使。",
+      "takeaway": "镜子治无聊，补妆是赠品。",
+      "confidence": "multi_factor",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "Signal v. Noise: Defining the problem of elevator waiting times",
+          "url": "https://signalvnoise.com/posts/1244-defining-the-problem-of-elevator-waiting-times"
+        },
+        {
+          "title": "David Maister: The Psychology of Waiting Lines",
+          "url": "https://davidmaister.com/articles/1/52"
+        }
+      ]
+    },
+    {
+      "id": "p008",
+      "no": 8,
+      "category": "物品与设计",
+      "question": "红绿灯为什么不是蓝橙紫？",
+      "options": [
+        {
+          "id": "A",
+          "text": "当年玻璃只有这仨色"
+        },
+        {
+          "id": "B",
+          "text": "实验证明人反应最快"
+        },
+        {
+          "id": "C",
+          "text": "抄铁路的：红光传得远，白灯出过误会"
+        }
+      ],
+      "answer": "C",
+      "explanation": "抄的铁路作业。红光波长最长，雾里传得最远，天然适合喊「停」，红色又自带危险联想，双保险。早年铁路用白灯表示通行，夜里星光路灯全是白，看错就出事，通行才改成绿。汽车上路把这套搬过来，黄色夹在中间当提醒：快变灯了，留点反应时间。跟心理学实验没关系。",
+      "takeaway": "红绿灯是铁路的遗产。",
+      "confidence": "multi_factor",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "HistoryFacts: Why Traffic Lights Are Red, Yellow & Green",
+          "url": "https://historyfacts.com/science-industry/article/why-are-traffic-lights-red-yellow-and-green"
+        }
+      ]
+    },
+    {
+      "id": "p009",
+      "no": 9,
+      "category": "语言与习惯",
+      "question": "OK 其实是一个报纸拼写错误？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是，1839年报纸玩笑，竞选带火的"
+        },
+        {
+          "id": "B",
+          "text": "不是，印第安语传来的"
+        },
+        {
+          "id": "C",
+          "text": "不是，二战美军电报码"
+        }
+      ],
+      "answer": "A",
+      "explanation": "是，全球口头禅是个拼写玩笑。1839年波士顿一家报纸赶时髦，跟风「故意拼错再缩写」的游戏，把 all correct 写成 oll korrect，缩成 OK。第二年竞选，范布伦的粉丝组了 OK 俱乐部刷标语，这词一夜成名。两个字母谁都会念，赶上电报铁路，想不火都难。",
+      "takeaway": "OK 是个拼写玩笑。",
+      "confidence": "confirmed",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "History.com: \"OK\" enters national vernacular",
+          "url": "https://www.history.com/this-day-in-history/march-23/ok-enters-national-vernacular"
+        },
+        {
+          "title": "Merriam-Webster: The Hilarious History of \"OK\"",
+          "url": "https://www.merriam-webster.com/wordplay/the-hilarious-history-of-ok-okay"
+        }
+      ]
+    },
+    {
+      "id": "p010",
+      "no": 10,
+      "category": "语言与习惯",
+      "question": "内卷不是网友发明的，谁玩火的？",
+      "options": [
+        {
+          "id": "A",
+          "text": "经济学家算GDP用的"
+        },
+        {
+          "id": "B",
+          "text": "学术老词，2020年被学生玩梗带火"
+        },
+        {
+          "id": "C",
+          "text": "游戏主播先喊的"
+        }
+      ],
+      "answer": "B",
+      "explanation": "词是学术圈的，火是学生点的。研究中国农耕的学者黄宗智拿 involution 形容「没有发展的增长」：活越干越多，收成不涨，系统在原地越缠越紧。2020年几张高校学生边骑车边用电脑的照片走红，「卷王」梗把这个冷词带成口头禅：饼没变大，人都更累。",
+      "takeaway": "内卷：活多了，收成没多。",
+      "confidence": "confirmed",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "光明日报《文摘报》：现在流行的“内卷”，原来的意思到底是啥",
+          "url": "https://epaper.gmw.cn/wzb/html/2020-10/27/nw.D110000wzb_20201027_5-06.htm"
+        }
+      ]
+    },
+    {
+      "id": "p011",
+      "no": 11,
+      "category": "语言与习惯",
+      "question": "抢到两毛钱为什么也会上头？",
+      "options": [
+        {
+          "id": "A",
+          "text": "金额随机，总想着下个更大"
+        },
+        {
+          "id": "B",
+          "text": "微信算法把大包推给活跃的人"
+        },
+        {
+          "id": "C",
+          "text": "红色让人直接上头"
+        }
+      ],
+      "answer": "A",
+      "explanation": "跟金额没关系，跟老虎机有关系。拼手气红包金额随机，「下一个可能更大」这口跟老虎机是同一套机制，比固定金额黏人。群里几十双眼睛盯着一个包，手慢无，抢不到就是当众掉队。再套上压岁钱那层红，点那一下赌运气、撑面子。2014年微信把它搬进聊天，红包从此成了社交货币。",
+      "takeaway": "红包就是掌上老虎机。",
+      "confidence": "multi_factor",
+      "status": "approved",
+      "sources": [
+        {
+          "title": "TechNode: Tencent and Alibaba at Digital Lucky Money War",
+          "url": "https://technode.com/2015/02/11/digital-lucky-money-war"
+        },
+        {
+          "title": "Tencent: Old Traditions Meet New Technology",
+          "url": "https://www.tencent.com/old-traditions-meet-new-technology-the-spring-festival-celebration-goes-virtual"
+        }
+      ]
+    },
+    {
+      "id": "p012",
+      "no": 12,
+      "category": "语言与习惯",
+      "question": "职场万能句，为什么偏偏是「辛苦了」？",
+      "options": [
+        {
+          "id": "A",
+          "text": "低成本认可，稳赚关系"
+        },
+        {
+          "id": "B",
+          "text": "制度规定的"
+        },
+        {
+          "id": "C",
+          "text": "日语直译传进来的"
+        }
+      ],
+      "answer": "A",
+      "explanation": "不浪漫，就是划算。它不花钱、不碰绩效，还能让对方觉得付出被看见，对平级下属都自然，说错场合的风险几乎为零。日语职场的「お疲れ様」早把问候致谢道别揉成一句，是成熟版本；中文职场缺的就是这种低成本认可，协作越细这句话越密。说的人多了，客套也能长成善意。",
+      "takeaway": "辛苦了，成本最低的人情。",
+      "confidence": "multi_factor",
+      "status": "draft",
+      "sources": [
+        {
+          "title": "Nippon.com: \"Otsukare Sama Desu\" — A Daily Greeting in Japanese Workplaces",
+          "url": "https://www.nippon.com/en/articles/-/54577"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BORED · 迷惑行为鉴定所</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <header class="topbar">
+      <span class="brand">BORED <em>//</em> 迷惑行为鉴定所</span>
+      <span class="chip cat" id="q-cat"></span>
+    </header>
+
+    <!-- 挑战态：先猜，作答前不显示发送者选择和答案 -->
+    <section id="view-challenge" class="view" hidden>
+      <div class="verdict-line">
+        <span class="chip case" id="case-tag">CASE ---</span>
+        <img class="char small" src="pixel/char-doubt.png" alt="鉴定官怀疑中">
+      </div>
+      <p class="kicker" id="c-kicker" aria-live="polite">有人给你塞了一张 BORED 卡，先猜，不告诉你 TA 选了啥。</p>
+      <h1 class="question" id="c-question" tabindex="-1"></h1>
+      <div class="options" id="c-options" role="group" aria-label="三个解释，选一个"></div>
+      <p class="hint">选一个你最愿意相信的解释</p>
+    </section>
+
+    <!-- 揭晓态：鉴定完毕 + 双方对照 + 反转钩子 -->
+    <section id="view-revealed" class="view" hidden>
+      <div class="verdict-line">
+        <span class="chip" id="r-verdict" tabindex="-1" aria-live="polite"></span>
+        <img class="char small" id="r-char" src="pixel/char-fail.png" alt="">
+      </div>
+      <p class="hook" id="r-hook"></p>
+      <div class="choices" id="r-choices"></div>
+      <p class="explain-label">为什么</p>
+      <div class="explanation-group" id="r-explanation"></div>
+      <div class="takeaway-box">
+        <p class="explain-label">一句话带走</p>
+        <p class="takeaway" id="r-takeaway"></p>
+      </div>
+      <details class="sources">
+        <summary>证据</summary>
+        <ul id="r-sources"></ul>
+      </details>
+      <div class="actions">
+        <button id="btn-reshare" class="btn" type="button">再甩给一个人</button>
+      </div>
+    </section>
+
+    <!-- 二次分享态 -->
+    <section id="view-own-share" class="view" hidden>
+      <div class="verdict-line">
+        <span class="chip win" id="o-title" tabindex="-1">把这道题甩给下一个人</span>
+        <img class="char small" src="pixel/char-win.png" alt="鉴定官得意">
+      </div>
+      <p class="share-text" id="o-text"></p>
+      <p class="share-link" id="o-link"></p>
+      <div class="actions">
+        <button id="btn-back" class="btn ghost" type="button">返回结果</button>
+        <button id="btn-copy" class="btn" type="button">复制给朋友</button>
+      </div>
+      <p class="feedback" id="o-feedback" aria-live="polite" role="status"></p>
+    </section>
+  </main>
+  <footer style="text-align:center;padding:var(--sp-3) 0 0;max-width:480px;margin:0 auto;"><a href="privacy.html" style="color:var(--cyan);font-size:12px;">隐私说明：我们收集的数据是零</a></footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

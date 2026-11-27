@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私说明 · BORED</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <header class="topbar">
+      <span class="brand">BORED <em>//</em> 隐私说明</span>
+    </header>
+
+    <section class="view" style="justify-content: flex-start;">
+      <h1 class="question">我们收集的数据是：零。</h1>
+
+      <p class="explanation">Bored 是一个完全本地的小游戏。没有账号，没有后台，没有统计代码，没有 AI 接口，没有 Cookie 分析。</p>
+
+      <div class="takeaway-box">
+        <p class="explain-label">插件</p>
+        <p class="explanation">权限只有 <strong>storage</strong>：仅在本机记住看过哪些题（已看题号、上一题、使用次数），存在浏览器的 chrome.storage.local 里，不上传。卸载即删除全部数据。不读取你正在浏览的网页、浏览历史、聊天、邮箱和输入内容。</p>
+      </div>
+
+      <div class="takeaway-box">
+        <p class="explain-label">挑战网页</p>
+        <p class="explanation">纯静态页面，无后端。仅用浏览器 localStorage 在本机记住看过哪些题。分享链接只含 p（题号）、a（发送者的选择）、v（内容版本）三个参数，不含任何身份信息。</p>
+      </div>
+
+      <div class="takeaway-box">
+        <p class="explain-label">托管</p>
+        <p class="explanation">页面托管在第三方静态平台（Vercel）。平台可能记录基础访问日志（IP、时间），这是所有网站的基础设施行为；Bored 不注入任何额外追踪。</p>
+      </div>
+
+      <p class="explanation">有疑问请到 GitHub 仓库提 Issue。</p>
+
+      <div class="actions" style="margin-top: var(--sp-4);">
+        <a class="btn ghost" href="index.html" style="text-align:center;">返回鉴定所</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

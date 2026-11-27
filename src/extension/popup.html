@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>BORED</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="card">
+    <header class="topbar">
+      <span class="brand">BORED <em>//</em> 迷惑行为鉴定所</span>
+      <span class="chip case" id="case-tag">CASE ---</span>
+    </header>
+
+    <!-- 问题态：点击图标直接出案，无登录/教程/设置/首页 -->
+    <section id="view-question" class="view" hidden>
+      <div class="q-head">
+        <img class="char" src="pixel/char-ask.png" alt="鉴定官提问中">
+        <h1 class="question" id="q-text" tabindex="-1"></h1>
+      </div>
+      <span class="chip cat" id="q-cat"></span>
+      <div class="options" id="q-options" role="group" aria-label="三个解释，选一个"></div>
+      <p class="hint">选一个你最愿意相信的解释</p>
+    </section>
+
+    <!-- 揭晓态：先反转钩子，再证据 -->
+    <section id="view-revealed" class="view" hidden>
+      <div class="verdict-line">
+        <span class="chip" id="r-verdict" tabindex="-1" aria-live="polite"></span>
+        <img class="char small" id="r-char" src="pixel/char-fail.png" alt="">
+      </div>
+      <p class="hook" id="r-hook"></p>
+      <div class="choices" id="r-choices"></div>
+      <p class="explain-label">为什么</p>
+      <div class="explanation-group" id="r-explanation"></div>
+      <div class="takeaway-box">
+        <p class="explain-label">一句话带走</p>
+        <p class="takeaway" id="r-takeaway"></p>
+      </div>
+      <details class="sources">
+        <summary><svg class="icon" aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges" fill="currentColor">
+  <!-- 证据：像素放大镜 -->
+  <rect x="3" y="3" width="6" height="1"/>
+  <rect x="3" y="9" width="6" height="1"/>
+  <rect x="2" y="4" width="1" height="5"/>
+  <rect x="9" y="4" width="1" height="5"/>
+  <rect x="9" y="9" width="2" height="2"/>
+  <rect x="11" y="11" width="2" height="2"/>
+  <rect x="12" y="10" width="2" height="1"/>
+  <rect x="10" y="12" width="1" height="2"/>
+</svg>
+证据</summary>
+        <ul id="r-sources"></ul>
+      </details>
+      <div class="actions">
+        <button id="btn-next" class="btn ghost" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges" fill="currentColor">
+  <!-- 下一案：像素骰子（五点） -->
+  <rect x="2" y="2" width="12" height="1"/>
+  <rect x="2" y="13" width="12" height="1"/>
+  <rect x="2" y="2" width="1" height="12"/>
+  <rect x="13" y="2" width="1" height="12"/>
+  <rect x="5" y="5" width="2" height="2"/>
+  <rect x="9" y="5" width="2" height="2"/>
+  <rect x="7" y="7" width="2" height="2"/>
+  <rect x="5" y="9" width="2" height="2"/>
+  <rect x="9" y="9" width="2" height="2"/>
+</svg>
+下一案</button>
+        <button id="btn-share" class="btn" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges" fill="currentColor">
+  <!-- 甩给朋友：像素信封外抛箭头 -->
+  <rect x="3" y="12" width="10" height="2"/>
+  <rect x="3" y="10" width="1" height="2"/>
+  <rect x="12" y="10" width="1" height="2"/>
+  <rect x="10" y="6" width="2" height="1"/>
+  <rect x="11" y="5" width="2" height="1"/>
+  <rect x="12" y="3" width="2" height="2"/>
+  <rect x="8" y="4" width="2" height="1"/>
+  <rect x="9" y="3" width="2" height="1"/>
+  <rect x="10" y="7" width="1" height="1"/>
+  <rect x="11" y="6" width="1" height="1"/>
+</svg>
+把这题甩给朋友</button>
+      </div>
+    </section>
+
+    <!-- 分享态 -->
+    <section id="view-share" class="view" hidden>
+      <div class="verdict-line">
+        <span class="chip win" id="s-title" tabindex="-1">把这题甩给朋友</span>
+        <img class="char small" src="pixel/char-win.png" alt="鉴定官得意">
+      </div>
+      <p class="share-text" id="s-text"></p>
+      <p class="share-link" id="s-link"></p>
+      <div class="actions">
+        <button id="btn-back" class="btn ghost" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges" fill="currentColor">
+  <!-- 返回：像素左箭头 -->
+  <rect x="6" y="5" width="1" height="1"/>
+  <rect x="5" y="6" width="1" height="1"/>
+  <rect x="4" y="7" width="3" height="2"/>
+  <rect x="5" y="9" width="1" height="1"/>
+  <rect x="6" y="10" width="1" height="1"/>
+  <rect x="7" y="7" width="6" height="2"/>
+</svg>
+返回</button>
+        <button id="btn-copy" class="btn" type="button">复制给朋友</button>
+      </div>
+      <p class="feedback" id="s-feedback" aria-live="polite" role="status"></p>
+    </section>
+
+    <!-- 错误态 -->
+    <section id="view-error" class="view" hidden>
+      <div class="verdict-line">
+        <span class="chip fail" id="e-title" tabindex="-1">机器故障</span>
+        <img class="char small" src="pixel/char-fail.png" alt="鉴定官故障">
+      </div>
+      <p class="explanation" id="e-text"></p>
+      <div class="actions">
+        <button id="btn-retry" class="btn" type="button">重试</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
