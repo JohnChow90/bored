@@ -2,7 +2,7 @@
 //   https://pingyeai.cn/bored?p=<cardId>&a=<senderChoice>&v=<contentVersion>
 // 纯逻辑模块：无 DOM / 网络。任一参数无效时返回降级信号（ok:false），绝不抛未捕获异常。
 
-export const SHARE_BASE_URL = 'https://pingyeai.cn/bored';
+export const SHARE_BASE_URL = 'https://pingyeai.cn/bored/';
 export const VALID_CHOICES = ['A', 'B', 'C'];
 
 export function isValidCardId(id) {
@@ -16,7 +16,8 @@ export function buildChallengeUrl({ cardId, choice, version, baseUrl = SHARE_BAS
   if (!VALID_CHOICES.includes(choice)) return null;
   if (typeof version !== 'string' || version.length === 0) return null;
   if (!Array.isArray(cards) || !cards.some(card => card && card.id === cardId)) return null;
-  const base = String(baseUrl).split(/[?#]/)[0].replace(/\/+$/, '');
+  // 保留调用方给的路径形式（含尾斜杠）：网页端依赖目录形式解析相对资源
+  const base = String(baseUrl).split(/[?#]/)[0];
   return `${base}?p=${encodeURIComponent(cardId)}&a=${encodeURIComponent(choice)}&v=${encodeURIComponent(version)}`;
 }
 

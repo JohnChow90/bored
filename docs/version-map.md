@@ -9,3 +9,7 @@
 | 构建报告 | dist/build-report.json | 同时记录 `packageVersion` 与 `contentVersion`，任何产物可回溯 |
 
 历史口径（仅供回溯，不再使用）：v0.1 时代 package 0.1.0 + 内容版本 1；v0.2 时代 package 0.2.0 + 内容版本 2。
+
+## 分享链接基址（2026-11-28 修订）
+
+Vercel cleanUrls 下 `/bored`（无尾斜杠）能出 HTML，但页面相对资源（app.js / cards.json / 样式）会解析到站点根导致 404。因此分享基址定为 **`https://pingyeai.cn/bored/`**（带尾斜杠，query 保留）；挑战网页的相对引用在该形式下全部正确解析。
