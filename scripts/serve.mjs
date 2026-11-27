@@ -24,6 +24,8 @@ const server = createServer(async (req, res) => {
   try {
     const url = new URL(req.url, `http://127.0.0.1:${PORT}`);
     let pathname = decodeURIComponent(url.pathname);
+    if (pathname === '/bored' || pathname === '/bored/') pathname = '/web/index.html';
+    else if (pathname.startsWith('/bored/')) pathname = '/web' + pathname.slice('/bored'.length);
     if (pathname.endsWith('/')) pathname += 'index.html';
     const safe = normalize(pathname).replace(/^(\.\.[/\\])+/, '');
     const file = join(ROOT, safe);
